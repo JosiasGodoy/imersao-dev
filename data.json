@@ -1,0 +1,304 @@
+[
+  {
+    "nome": "Vue.js",
+    "descricao": "Framework progressivo de JavaScript focado na construção de interfaces de usuário reativas.",
+    "data_criacao": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "reatividade",
+      "web development"
+    ]
+  },
+  {
+    "nome": "Go",
+    "descricao": "Linguagem de programação compilada, concorrente e tipada estaticamente, desenvolvida pelo Google.",
+    "data_criacao": "2009",
+    "link": "https://golang.org/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "concorrência",
+      "sistemas"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Plataforma para desenvolver, enviar e executar aplicações dentro de contêineres.",
+    "data_criacao": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "devops",
+      "containerização",
+      "ferramenta",
+      "infraestrutura"
+    ]
+  },
+  {
+    "nome": "Kubernetes",
+    "descricao": "Sistema open-source para automatizar a implantação, escalonamento e gerenciamento de aplicações em contêineres.",
+    "data_criacao": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "devops",
+      "orquestração",
+      "cloud native",
+      "plataforma"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Banco de dados NoSQL orientado a documentos, conhecido por sua flexibilidade e escalabilidade horizontal.",
+    "data_criacao": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "documentos",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Sistema de gerenciamento de banco de dados relacional de código aberto, focado em extensibilidade e conformidade SQL.",
+    "data_criacao": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "sql",
+      "relacional",
+      "open source"
+    ]
+  },
+  {
+    "nome": "TypeScript",
+    "descricao": "Superset de JavaScript que adiciona tipagem estática opcional, compilando para JavaScript puro.",
+    "data_criacao": "2012",
+    "link": "https://www.typescriptlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "tipagem estática",
+      "ferramenta",
+      "frontend",
+      "backend"
+    ]
+  },
+  {
+    "nome": "React Native",
+    "descricao": "Framework para desenvolvimento de aplicações móveis nativas usando React e JavaScript.",
+    "data_criacao": "2015",
+    "link": "https://reactnative.dev/",
+    "tags": [
+      "framework",
+      "mobile",
+      "cross-platform",
+      "frontend"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Plataforma de streaming de eventos distribuída para a construção de pipelines de dados em tempo real.",
+    "data_criacao": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "big data",
+      "streaming",
+      "mensageria",
+      "infraestrutura"
+    ]
+  },
+  {
+    "nome": "AWS",
+    "descricao": "Plataforma de computação em nuvem mais abrangente e amplamente adotada do mundo.",
+    "data_criacao": "2006",
+    "link": "https://aws.amazon.com/",
+    "tags": [
+      "cloud computing",
+      "infraestrutura",
+      "serviços",
+      "iaas"
+    ]
+  },
+  {
+    "nome": "Laravel",
+    "descricao": "Framework PHP com sintaxe elegante e expressiva, focado na simplificação de tarefas de desenvolvimento web.",
+    "data_criacao": "2011",
+    "link": "https://laravel.com/",
+    "tags": [
+      "framework",
+      "backend",
+      "php",
+      "mvc",
+      "web development"
+    ]
+  },
+  {
+    "nome": "Scrum",
+    "descricao": "Framework ágil para gerenciar projetos complexos, enfatizando a entrega incremental e a colaboração.",
+    "data_criacao": "1995",
+    "link": "https://www.scrum.org/",
+    "tags": [
+      "metodologia ágil",
+      "gerenciamento de projetos",
+      "framework"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) para provisionar e gerenciar recursos de nuvem.",
+    "data_criacao": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "devops",
+      "iac",
+      "cloud computing",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Svelte",
+    "descricao": "Compilador que transforma componentes em código Vanilla JS altamente eficiente, sem runtime overhead.",
+    "data_criacao": "2016",
+    "link": "https://svelte.dev/",
+    "tags": [
+      "framework",
+      "frontend",
+      "compilador",
+      "reatividade"
+    ]
+  },
+  {
+    "nome": "Node.js",
+    "descricao": "Ambiente de execução (runtime) de JavaScript assíncrono e orientado a eventos para construir aplicações de rede escaláveis.",
+    "data_criacao": "2009",
+    "link": "https://nodejs.org/",
+    "tags": [
+      "runtime",
+      "backend",
+      "servidor",
+      "javascript"
+    ]
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Linguagem de programação focada em segurança de memória, performance e concorrência.",
+    "data_criacao": "2010",
+    "link": "https://www.rust-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "sistemas",
+      "performance",
+      "segurança"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Servidor de estrutura de dados em memória (in-memory) usado como cache, banco de dados ou message broker.",
+    "data_criacao": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "banco de dados",
+      "cache",
+      "nosql",
+      "in-memory"
+    ]
+  },
+  {
+    "nome": "Neo4j",
+    "descricao": "Banco de dados de grafos (Graph Database) mais popular, projetado para armazenar e consultar relações complexas.",
+    "data_criacao": "2007",
+    "link": "https://neo4j.com/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "grafos",
+      "análise de dados"
+    ]
+  },
+  {
+    "nome": "GitHub Actions",
+    "descricao": "Plataforma de CI/CD integrada ao GitHub que facilita a automação de workflows de desenvolvimento de software.",
+    "data_criacao": "2018",
+    "link": "https://github.com/features/actions",
+    "tags": [
+      "ci/cd",
+      "devops",
+      "automação",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "OpenAPI Specification",
+    "descricao": "Padrão de especificação de interfaces de API RESTful que permite a descrição, produção e consumo de serviços.",
+    "data_criacao": "2015",
+    "link": "https://www.openapis.org/",
+    "tags": [
+      "api design",
+      "especificação",
+      "documentação",
+      "rest"
+    ]
+  },
+  {
+    "nome": "Redux",
+    "descricao": "Biblioteca de gerenciamento de estado previsível para aplicações JavaScript, frequentemente usada com React.",
+    "data_criacao": "2015",
+    "link": "https://redux.js.org/",
+    "tags": [
+      "frontend",
+      "gerenciamento de estado",
+      "biblioteca",
+      "arquitetura"
+    ]
+  },
+  {
+    "nome": "AWS Lambda",
+    "descricao": "Serviço de computação serverless (sem servidor) que permite executar código sem provisionar ou gerenciar infraestrutura.",
+    "data_criacao": "2014",
+    "link": "https://aws.amazon.com/lambda/",
+    "tags": [
+      "serverless",
+      "faas",
+      "cloud computing",
+      "backend"
+    ]
+  },
+  {
+    "nome": "Ansible",
+    "descricao": "Motor de automação open source que gerencia infraestrutura e implanta aplicações utilizando código declarativo.",
+    "data_criacao": "2012",
+    "link": "https://www.ansible.com/",
+    "tags": [
+      "devops",
+      "automação",
+      "configuração",
+      "iac"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Linguagem de consulta de dados para APIs que permite aos clientes solicitar exatamente os dados de que precisam.",
+    "data_criacao": "2015",
+    "link": "https://graphql.org/",
+    "tags": [
+      "api",
+      "linguagem de consulta",
+      "backend",
+      "otimização"
+    ]
+  },
+  {
+    "nome": "Electron",
+    "descricao": "Framework para a criação de aplicações desktop nativas usando tecnologias web (HTML, CSS e JavaScript).",
+    "data_criacao": "2013",
+    "link": "https://www.electronjs.org/",
+    "tags": [
+      "framework",
+      "desktop",
+      "cross-platform",
+      "frontend",
+      "javascript"
+    ]
+  }
+]
